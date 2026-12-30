@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem or anything private
+    url: https://cracwindow.vercel.app/#/suggest
+    about: Send it through the suggestion box, where only the admin can read it.

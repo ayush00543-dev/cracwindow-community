@@ -1,0 +1,12 @@
+name: Something is broken
+description: A page, video, paper or result that isn't right
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes: { label: "Which page or subject?", placeholder: "Video Lectures, CSE, semester 3, Data Structures" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What is wrong?", description: "Everyone can read this. Leave out roll numbers, emails and passwords." }
+    validations: { required: true }
